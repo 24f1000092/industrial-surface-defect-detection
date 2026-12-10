@@ -1,0 +1,10 @@
+# PyTorch inference runtime
+# Hugging Face Spaces will install the CPU-compatible build on its default CPU hardware.
+torch>=2.2.0
+
+# Match the model library version recorded in the training notebook.
+segmentation-models-pytorch==0.6.0
+
+gradio>=5.0.0
+numpy>=1.26.0
+Pillow>=10.0.0
